@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROTOCOLO COMPLEMENTAR — CENTRAL DE INTELIGÊNCIA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scanlines"></div>
+    <div class="terminal-overlay"></div>
+
+    <div class="container">
+
+        <!-- TELA 0: ABERTURA / ALERTA INICIAL -->
+        <section id="screen-alert" class="screen active">
+            <div id="alert-sequence" class="terminal-text"></div>
+            <div id="alert-cta" class="alert-cta hidden">
+                <div class="protocol-header">
+                    <div class="protocol-badge">PROTOCOLO COMPLEMENTAR DE VALIDAÇÃO</div>
+                    <div class="priority-row">
+                        <span class="priority-label">NÍVEL DE PRIORIDADE:</span>
+                        <span class="priority-value blink-text">MÁXIMO</span>
+                    </div>
+                </div>
+                <button id="btn-start" class="btn btn-primary">INICIAR VALIDAÇÃO</button>
+            </div>
+        </section>
+
+        <!-- TELA 1: DASHBOARD PRINCIPAL -->
+        <section id="screen-dashboard" class="screen">
+            <header class="dashboard-header">
+                <div class="header-left">
+                    <span class="status-dot blink"></span>
+                    <span class="header-title">PROTOCOLO COMPLEMENTAR — ATIVO</span>
+                </div>
+                <div class="header-right">
+                    <span class="agent-label">AGENTE: <span class="highlight">ESTELA</span></span>
+                </div>
+            </header>
+
+            <div class="progress-wrapper">
+                <div class="progress-text">VALIDAÇÃO EM ANDAMENTO: <span id="progress-percentage">0%</span></div>
+                <div class="progress-bar-container">
+                    <div id="main-progress-bar" class="progress-bar-fill" style="width: 0%;"></div>
+                </div>
+            </div>
+
+            <!-- Área de Conteúdo Dinâmico -->
+            <div id="dynamic-content" class="dynamic-content-area">
+                <!-- Conteúdo injetado via JS -->
+            </div>
+
+        </section>
+
+        <!-- TELA FINAL -->
+        <section id="screen-final" class="screen">
+            <div id="final-sequence" class="terminal-text-final"></div>
+        </section>
+
+    </div>
+
+    <!-- MODAL: Arquivo Oculto -->
+    <div id="modal-hidden-file" class="modal-overlay hidden">
+        <div class="modal-box">
+            <div class="modal-header">
+                <span class="modal-badge">ARQUIVO OCULTO DESBLOQUEADO</span>
+            </div>
+            <div class="modal-body">
+                <p class="modal-label">Observação interna:</p>
+                <p class="modal-text">A suspeita apresenta capacidade incomum de transformar dias comuns em memórias.</p>
+            </div>
+            <button id="btn-close-modal" class="btn">FECHAR ARQUIVO</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
